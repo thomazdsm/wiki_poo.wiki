@@ -21,3 +21,31 @@
 >* Herança
 >* Polimorfismo
 >* Abstração
+
+4. Conceitos de Estruturação
+>* Composição
+>* Agregação
+>* Associação
+>* Sobrecarga de métodos
+>* Sobrescrita de métodos
+>* Classes abstratas
+>* Interfaces
+>* Pacotes/Namespaces
+
+5. Recursos Avançados
+>* Generics/Templates
+>* Coleções e estruturas de dados orientadas a objetos
+>* Tratamento de exceções
+>* Classes internas
+>* Classes anônimas
+>* Enumerações (Enum)
+>* Métodos e classes estáticas
+>* Interfaces funcionais (Java 8+)
+>* Expressões Lambda
+
+6. Padrões e Boas Práticas
+>* Princípios SOLID
+>* Design Patterns
+>* Clean Code
+>* Arquitetura em camadas
+
