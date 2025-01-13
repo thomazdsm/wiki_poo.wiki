@@ -1,5 +1,3 @@
-# Conceitos Fundamentais
-
 Autor: Thomaz da Silva Machado
 
 ## 1. Paradigma de Programação
