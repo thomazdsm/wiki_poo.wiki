@@ -22,7 +22,7 @@
 >* Polimorfismo
 >* Abstração
 
-4. Conceitos de Estruturação
+4. [Conceitos de Estruturação](https://github.com/thomazdsm/wiki_poo/wiki/4.-Conceitos-de-Estrutura%C3%A7%C3%A3o)
 >* Composição
 >* Agregação
 >* Associação
@@ -32,7 +32,7 @@
 >* Interfaces
 >* Pacotes/Namespaces
 
-5. Recursos Avançados
+5. [Recursos Avançados](https://github.com/thomazdsm/wiki_poo/wiki/5.-Recursos-Avan%C3%A7ado)
 >* Generics/Templates
 >* Coleções e estruturas de dados orientadas a objetos
 >* Tratamento de exceções
@@ -43,7 +43,7 @@
 >* Interfaces funcionais (Java 8+)
 >* Expressões Lambda
 
-6. Padrões e Boas Práticas
+6. [Padrões e Boas Práticas](https://github.com/thomazdsm/wiki_poo/wiki/6.-Padr%C3%B5es-e-Boas-Pr%C3%A1ticas)
 >* Princípios SOLID
 >* Design Patterns
 >* Clean Code
