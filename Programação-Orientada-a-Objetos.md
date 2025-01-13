@@ -1,4 +1,4 @@
-# Programação Orientada a Objetos - Conceitos Fundamentais
+# Conceitos Fundamentais
 
 Autor: Thomaz da Silva Machado
 
