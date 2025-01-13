@@ -16,7 +16,7 @@
 >* Modificadores de acesso (public, private, protected)
 >* Palavras reservadas
 
-3. [Pilares da POO] (https://github.com/thomazdsm/wiki_poo/wiki/3.-Os-Quatro-Pilares-da-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
+3. [Pilares da POO](https://github.com/thomazdsm/wiki_poo/wiki/3.-Os-Quatro-Pilares-da-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
 >* Encapsulamento
 >* Herança
 >* Polimorfismo
